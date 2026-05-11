@@ -1,0 +1,85 @@
+{
+  "mcqs": {
+    "easy": [
+      {
+        "question": "What does CPU stand for?",
+        "options": [
+          "Computer Personal Unit",
+          "Central Processing Unit",
+          "Central Program Utility",
+          "Control Processing User"
+        ],
+        "answer": "Central Processing Unit"
+      },
+      {
+        "question": "Which device is primarily used to input text into a computer?",
+        "options": ["Monitor", "Keyboard", "Printer", "Speaker"],
+        "answer": "Keyboard"
+      },
+      {
+        "question": "Which of the following is an operating system?",
+        "options": [
+          "Windows 11",
+          "Microsoft Word",
+          "Google Chrome",
+          "Adobe Photoshop"
+        ],
+        "answer": "Windows 11"
+      },
+      {
+        "question": "The following are programming languages except?",
+        "options": ["Python", "Java", "React", "JavaScript"],
+        "answer": "React"
+      }
+    ],
+    "medium": [
+      {
+        "question": "Which data structure uses the FIFO principle?",
+        "options": ["Stack", "Queue", "Tree", "Graph"],
+        "answer": "Queue"
+      },
+      {
+        "question": "What is the primary purpose of RAM in a computer?",
+        "options": [
+          "Permanent storage",
+          "Temporary memory for active processes",
+          "Power supply management",
+          "Network communication"
+        ],
+        "answer": "Temporary memory for active processes"
+      },
+      {
+        "question": "Which protocol is mainly used for secure web browsing?",
+        "options": ["HTTP", "FTP", "HTTPS", "SMTP"],
+        "answer": "HTTPS"
+      }
+    ],
+    "hard": [
+      {
+        "question": "What is the time complexity of binary search in a sorted array?",
+        "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+        "answer": "O(log n)"
+      },
+      {
+        "question": "Which layer of the OSI model is responsible for routing packets?",
+        "options": [
+          "Transport Layer",
+          "Data Link Layer",
+          "Network Layer",
+          "Application Layer"
+        ],
+        "answer": "Network Layer"
+      },
+      {
+        "question": "In object-oriented programming, what does inheritance allow?",
+        "options": [
+          "Objects to store data permanently",
+          "A class to acquire properties and methods of another class",
+          "Programs to execute faster",
+          "Data to be encrypted automatically"
+        ],
+        "answer": "A class to acquire properties and methods of another class"
+      }
+    ]
+  }
+}
